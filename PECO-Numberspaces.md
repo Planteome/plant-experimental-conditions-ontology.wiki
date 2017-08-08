@@ -4,6 +4,8 @@ In use:
 * EO:0007503 to EO:0007574
 * EO:0007610 to EO:0007634
 
+[https://docs.google.com/spreadsheets/d/1Lhh533l13767gk_rR5-nEO4TiSQTJYg_fl8oaT8b2O4/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1Lhh533l13767gk_rR5-nEO4TiSQTJYg_fl8oaT8b2O4/edit?usp=sharing)
+
 Obsoletes:  
 EO:0001002  
 EO:0007006  
@@ -25,6 +27,4 @@ EO:0007355
 EO:0007380  
 EO:0007381  
 EO:0007393  
- 
-
 
