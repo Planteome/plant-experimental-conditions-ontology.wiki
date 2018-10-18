@@ -1,8 +1,8 @@
 In use:
-* EO:0001001 to EO:0001062 
-* EO:0007001 to EO:0007415
-* EO:0007503 to EO:0007574
-* EO:0007610 to EO:0007634
+* PECO:0001001 to PECO:0001062 
+* PECO:0007001 to PECO:0007415
+* PECO:0007503 to PECO:0007574
+* PECO:0007610 to PECO:0007634
 
 [PECO (EO) Numberspaces gDrive](https://docs.google.com/spreadsheets/d/1Lhh533l13767gk_rR5-nEO4TiSQTJYg_fl8oaT8b2O4/edit?usp=sharing)
 
