@@ -14,11 +14,8 @@ PECO:0001069	green manure exposure
 
 # Obsoletes:  
 EO:0001002  plant growth environment
-
 EO:0007006  monocot mixed crop neighbor
-
 EO:0007007  monocot weed plant neighbor
-
 EO:0007039  dicot weed plant neighbor
 EO:0007040  dicot mixed crop neighbor
 EO:0007056  soil flora
