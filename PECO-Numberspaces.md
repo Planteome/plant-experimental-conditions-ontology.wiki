@@ -11,6 +11,7 @@
 * PECO:0001067	castor meal exposure
 * PECO:0001068	rapeseed meal exposure
 * PECO:0001069	green manure exposure
+* PECO:0001070 calcium carbonate exposure (liming)
 
 # Obsoletes:  
 * EO:0001002  plant growth environment
