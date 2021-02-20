@@ -8,10 +8,12 @@
 
 
 # Newly Added terms:
-* PECO:0001067	castor meal exposure
-* PECO:0001068	rapeseed meal exposure
-* PECO:0001069	green manure exposure
+* PECO:0001067 castor meal exposure
+* PECO:0001068 rapeseed meal exposure
+* PECO:0001069 green manure exposure
 * PECO:0001070 calcium carbonate exposure (liming)
+* PECO:0001071 Zymoseptoria tritici exposure
+* PECO:0001072 Rhizobium leguminosarum exposure
 
 # Obsoletes:  
 * EO:0001002  plant growth environment
