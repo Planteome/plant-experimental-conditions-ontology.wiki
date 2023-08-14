@@ -1,7 +1,10 @@
 # Plant Experimental Conditions Ontology
 # New terms added:
+
 PECO:0001071 Zymoseptoria tritici exposure
+
 PECO:0001072 Rhizobium leguminosarum exposure
+
 PECO:0001073 aeroponic plant growth media exposure
 
 
