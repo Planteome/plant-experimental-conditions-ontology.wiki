@@ -1,11 +1,11 @@
-V4.0 PECO Terms Added:
-potassium fertilizer exposure (PECO:0001064)
-potassium chloride exposure (PECO:0001065)
-nematicide exposure (PECO:0001066)
-castor meal exposure (PECO:0001067)
-rapeseed meal exposure (PECO:0001068)
-green manure exposure (PECO:0001069)
-calcium carbonate exposure (PECO:0001070)
+**V4.0 PECO Terms Added:**
+* potassium fertilizer exposure (PECO:0001064)
+* potassium chloride exposure (PECO:0001065)
+* nematicide exposure (PECO:0001066)
+* castor meal exposure (PECO:0001067)
+* rapeseed meal exposure (PECO:0001068)
+* green manure exposure (PECO:0001069)
+* calcium carbonate exposure (PECO:0001070)
 
 
 Revised definitions and/or comment:
