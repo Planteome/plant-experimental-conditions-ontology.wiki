@@ -14,6 +14,9 @@
 * PECO:0001070 calcium carbonate exposure (liming)
 * PECO:0001071 Zymoseptoria tritici exposure
 * PECO:0001072 Rhizobium leguminosarum exposure
+* PECO:0001073 aeroponic plant growth media exposure
+* PECO:0001074 Knop's solution exposure
+* PECO:0001075 Oomycota exposure
 
 # Obsoletes:  
 * EO:0001002  plant growth environment
