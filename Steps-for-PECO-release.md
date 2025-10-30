@@ -8,7 +8,7 @@
 2. Run release: make prepare_release. This process can take some time.
 3. If everything went well, you should see this message: Release files are now in $(RELEASEDIR) - now you should commit, push and make a release on github.
 ## Check the release and create a PR
-1. Open the main release (peco.owl) in you favourite development environment (i.e. Protégé) and eyeball the hierarchy. We recommend two simple checks:
+1. Open the main release (peco.owl) in you favorite development environment (i.e. Protégé) and eyeball the hierarchy. We recommend two simple checks:
 * Does the very top level of the hierarchy look ok? This means that all new terms have been imported/updated correctly.
 * Does at least one change that you know should be in this release appear? For example, a new class. This means that the release was actually based on the recent edit file.
 2. Commit your changes to the branch and make a pull request
@@ -21,5 +21,10 @@ Once your checks have passed, and your reviews are completed, you can now merge 
 3. You can write whatever you want in the release title, but we typically write the date again. The description underneath should contain a concise list of changes or term additions.
 4. Click "Publish release". Done.
 
+Note: this tutorial was inspired by the one from [pato](http://pato-ontology.github.io/pato/odk-workflows/ReleaseWorkflow/)_
 
-_Note: this tutorial was inspired by the one from [pato](http://pato-ontology.github.io/pato/odk-workflows/ReleaseWorkflow/)_
+## Generate Zenodo DOI for the release
+1. If the repository is set up correctly, the Zenodo DOI should be automatically created 
+2. If not, you can upload the Release files to generate
+3. Review and update the metadata on Zenodo
+4. Check that the updated DOI is shown on the project GitHub page, if not update link manually
