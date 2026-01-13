@@ -32,6 +32,9 @@
 * PECO:0007131 middle infrared light exposure: The treatment using middle infrared light involving middle light that contains energy in the range of wavelengths 1300-3000nm.
 * PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000nm.
 * PECO:0007202 infrared light exposure: The treatment using infrared (IR) light in the wavelength range of 700nm-1mm.
+* PECO:0007221 visible light exposure: The treatment using visible light in the wavelength range of 380-780 nM.
+comment: Visible light is the portion of the electromagnetic spectrum that is visible to the human eye. The optical spectrum is a composite, or mixture, of the various colors.
+* PECO:0007222 ultraviolet light exposure: The treatment using UV light involving electromagnetic radiation in the wavelength range of 100-400nm.
 * 
 
 
@@ -40,7 +43,9 @@
 * PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
 * PECO:0007131 'middle infra-red light exposure' to 'middle infrared light exposure'
 * PECO:0007132 'far infra-red light exposure' to 'far infrared light exposure'
-* PECO:0007202 IR light exposure to infrared light exposure
+* PECO:0007202 'IR light exposure' to 'infrared light exposure'
+* PECO:0007222 'UV light exposure' to 'ultraviolet light exposure'
+*
 
 
 
