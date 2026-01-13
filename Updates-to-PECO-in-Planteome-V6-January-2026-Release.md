@@ -25,9 +25,16 @@
 * PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
 * PECO:0007151 radiation exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) with a radiation type, intensity or quantity.
 * PECO:0007175 temperature environment exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to variations in temperature.
+* PECO:0007001 UV-B light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 280-315nm.
+* PECO:0007002 UV-A light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 315-400nm.
+* PECO:0007129 UV-C light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 100-280nm.
+* PECO:0007130 near infrared light exposure: The treatment using infrared light that contains energy in the range of wavelengths 750-1300nm, which is closest to visible light.
+*
+
 
 # Revised Names
 * PECO:0007404 'drought environment' exposure to 'drought exposure'
+* PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
 
 
 
