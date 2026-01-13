@@ -31,6 +31,12 @@
 
 
 
-# Obsoleted terms:
+# Obsoleted terms (lacked def'ns or annotations since creation):
 * PECO:0007004 loam content exposure
-* 
+* PECO:0007610 3-H exposure
+* PECO:0007611 3-H-deoxycytidine exposure
+* PECO:0007612 3-H-thymidine exposure
+* PECO:0007613 32-P exposure
+* PECO:0007614 agr ray exposure
+* PECO:0007615 Bevatron irradiation exposure
+* PECO:0007616 deuteron irradiation exposure
