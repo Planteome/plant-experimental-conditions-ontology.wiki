@@ -12,12 +12,22 @@
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
 * Revised and updated the PECO-README-editors.md on GitHub
 
-# Created definitions:
+# Created definitions for existing terms that had no definition:
+* PECO:0007156 clay soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to clay soil. 
+* PECO:0007157 loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to loam soil.
+* PECO:0007158 sandy soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy soil.
+* PECO:0007158 sandy soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy soil.
+* PECO:0007159 sandy loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy loam soil.
+* PECO:0007373 mechanical damage exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to mechanical damage.
+* PECO:0007406 nitrate exposure: A nitrogen fertilizer exposure (PECO:0007102) involving a treatment or exposure of a plant structure (PO:0009011) to nitrate.
 
 # Revised definitions:
 * PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
-* 
+* PECO:0007151 radiation exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) with a radiation type, intensity or quantity.
+* PECO:0007175 temperature environment exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to variations in temperature.
 
+# Revised Names
+* PECO:0007404 'drought environment' exposure to 'drought exposure'
 
 
 
