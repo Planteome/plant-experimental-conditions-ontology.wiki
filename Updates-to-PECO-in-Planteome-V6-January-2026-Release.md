@@ -1,5 +1,5 @@
 # New terms added:
-* Knop's solution exposure (PECO:0001074): A hydroponic plant culture media exposure (PECO:0007067) which is an exposure to Knop's solution during growth.  Comment: Knop's solution is a nutrient solution used in growth experiments with higher plants and containing definite proportions of calcium nitrate, potassium nitrate, magnesium sulfate, monobasic potassium phosphate, and potassium chloride dissolved in water (https://www.merriam-webster.com/dictionary).
+* Knop's solution exposure (PECO:0001074): A hydroponic plant culture media exposure (PECO:0007067) which is an exposure to Knop's solution during growth.  Comment: Knop's solution is a nutrient solution used in growth experiments with higher plants and containing definite proportions of calcium nitrate, potassium nitrate, magnesium sulfate, monobasic potassium phosphate, and potassium chloride dissolved in water.
 * Oomycota exposure (PECO:0001075): A biotic plant exposure (PECO:0007357) involving the exposure of a plant structure (PO:0009011) to an Oomycete organism. [NCBITaxon:4762, PECO:cooperl]
 
 
@@ -40,3 +40,9 @@
 * PECO:0007614 agr ray exposure
 * PECO:0007615 Bevatron irradiation exposure
 * PECO:0007616 deuteron irradiation exposure
+* PECO:0007617 ggr ray exposure
+* PECO:0007618 137-Cs or ggr ray exposure
+* PECO:0007619 226-Ra or agr ray exposure
+* PECO:0007620 60-Co or ggr ray exposure
+
+*
