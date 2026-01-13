@@ -10,3 +10,4 @@
 * Moved four terms to be is_a: PECO:0001075 ! Oomycota exposure
 * Revised and updated NCBI Taxon IDs
 * Revised definitions and fixed typos
+* Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
