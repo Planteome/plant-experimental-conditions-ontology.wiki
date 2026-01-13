@@ -28,13 +28,19 @@
 * PECO:0007001 UV-B light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 280-315nm.
 * PECO:0007002 UV-A light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 315-400nm.
 * PECO:0007129 UV-C light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 100-280nm.
-* PECO:0007130 near infrared light exposure: The treatment using infrared light that contains energy in the range of wavelengths 750-1300nm, which is closest to visible light.
-*
+* PECO:0007130 near infrared light exposure: The treatment using infrared light that contains energy in the range of wavelengths 750-1300nm, which is closest to visible light. 
+* PECO:0007131 middle infrared light exposure: The treatment using middle infrared light involving middle light that contains energy in the range of wavelengths 1300-3000nm.
+* PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000nm.
+* PECO:0007202 infrared light exposure: The treatment using infrared (IR) light in the wavelength range of 700nm-1mm.
+* 
 
 
 # Revised Names
 * PECO:0007404 'drought environment' exposure to 'drought exposure'
 * PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
+* PECO:0007131 'middle infra-red light exposure' to 'middle infrared light exposure'
+* PECO:0007132 'far infra-red light exposure' to 'far infrared light exposure'
+* PECO:0007202 IR light exposure to infrared light exposure
 
 
 
