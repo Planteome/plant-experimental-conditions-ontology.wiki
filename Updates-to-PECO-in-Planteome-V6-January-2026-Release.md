@@ -3,11 +3,11 @@
 * Oomycota exposure (PECO:0001075): A biotic plant exposure (PECO:0007357) involving the exposure of a plant structure (PO:0009011) to an Oomycete organism. [NCBITaxon:4762, PECO:cooperl]
 
 
-
 # Other Edits and Fixes:
 * Fixed and updated the CHEBI imports for the exposure patterns
 * Moved 2 fungal exposures that were showing up in the wrong place in browser
 * Moved four terms to be is_a: PECO:0001075 ! Oomycota exposure
-* Revised and updated NCBI Taxon IDs
-* Revised definitions and fixed typos
+* Revised and updated NCBI Taxon IDs, added ~ 23 missing NCBI IDs 
+* Revised definitions and fixed typos on many terms
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
+* Revised and updated the PECO-README-editors.md on GitHub
