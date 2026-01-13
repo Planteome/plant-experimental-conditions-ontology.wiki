@@ -11,3 +11,16 @@
 * Revised definitions and fixed typos on many terms
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
 * Revised and updated the PECO-README-editors.md on GitHub
+
+# Created definitions:
+
+# Revised definitions:
+* PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
+* 
+
+
+
+
+# Obsoleted terms:
+* PECO:0007004 loam content exposure
+* 
