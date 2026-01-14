@@ -16,12 +16,17 @@
 * PECO:0007156 clay soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to clay soil. 
 * PECO:0007157 loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to loam soil.
 * PECO:0007158 sandy soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy soil.
-* PECO:0007158 sandy soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy soil.
 * PECO:0007159 sandy loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy loam soil.
 * PECO:0007373 mechanical damage exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to mechanical damage.
 * PECO:0007406 nitrate exposure: A nitrogen fertilizer exposure (PECO:0007102) involving a treatment or exposure of a plant structure (PO:0009011) to nitrate.
 * PECO:0007395 river delta region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing in the delta of a river where flooding can occur.
+* PECO:0007075 high light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 500–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
+* PECO:0007076 moderate light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 200–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * 
+
+
+
+
 
 # Revised definitions:
 * PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
@@ -45,7 +50,7 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007359 plant experimental condition: A plant exposure (PECO:0001001) and/or study condition (PECO:0007231) applied to a whole plant (PO:0000003), a plant structure (PO:00090119), and/or a plant population.
 * ECO:0007176 altitude exposure: An ecological environment exposure (PECO:0007064) involving growth at a given elevation or height above sea level.
 * PECO:0007178 atmospheric pressure exposure: An ecological environment exposure (PECO:0007064) involving growth at a given air pressure.
-* 
+* PECO:0007152 radiation intensity exposure: The treatment involving amount of energy of any radiation incident upon (or flowing through) unit area, in unit time."
 
 
 # Revised Names
