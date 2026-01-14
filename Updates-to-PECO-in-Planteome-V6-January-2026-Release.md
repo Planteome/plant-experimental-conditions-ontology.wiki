@@ -29,13 +29,17 @@
 * PECO:0007002 UV-A light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 315-400nm.
 * PECO:0007129 UV-C light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 100-280nm.
 * PECO:0007130 near infrared light exposure: The treatment using infrared light that contains energy in the range of wavelengths 750-1300nm, which is closest to visible light. 
-* PECO:0007131 middle infrared light exposure: The treatment using middle infrared light involving middle light that contains energy in the range of wavelengths 1300-3000nm.
-* PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000nm.
-* PECO:0007202 infrared light exposure: The treatment using infrared (IR) light in the wavelength range of 700nm-1mm.
+* PECO:0007131 middle infrared light exposure: The treatment using middle infrared light that contains energy in the range of wavelengths 1300-3000 nm.
+* PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000 nm.
+* PECO:0007202 infrared light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to infrared (IR) light in the wavelength range of 780 nm-1mm.
 * PECO:0007221 visible light exposure: The treatment using visible light in the wavelength range of 380-780 nM.
 comment: Visible light is the portion of the electromagnetic spectrum that is visible to the human eye. The optical spectrum is a composite, or mixture, of the various colors.
 * PECO:0007222 ultraviolet light exposure: The treatment using UV light involving electromagnetic radiation in the wavelength range of 100-400nm.
-* 
+* PECO:0007002 UV-A light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 315-400 nm. 
+* PECO:0007001 UV-B light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 280-315 nm.
+* PECO:0007129 UV-C light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 100-280 nm.
+* PECO:0007203 far red light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to far red light in the wavelength range of 700-800 nm.
+
 
 
 # Revised Names
