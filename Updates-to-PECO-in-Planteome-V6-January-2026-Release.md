@@ -12,10 +12,22 @@
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
 * Revised and updated the PECO-README-editors.md on GitHub
 * Removed dual or triple  parentage on PECO:0007161 air temperature exposure; PECO:0007382 wind environment exposure; PECO:0007332 cold air temperature exposure; PECO:0007338 cold water temperature exposure; PECO:0007368 high water temperature exposure; 
+
+#Terms moved to new parent
 * PECO:0001018 cadmium exposure - moved to PECO:0001004 inorganic chemical exposure
 * PECO:0001020 carbon dioxide exposure - moved to PECO:0007023 ! gaseous exposure
 * PECO:0001070 calcium carbonate exposure - moved to is_a: PECO:0007297 ! calcium nutrient exposure
 * PECO:0007048 sodium chloride exposure - moved to is_a: PECO:0001004 ! inorganic chemical exposure
+* PECO:0001006 phosphate exposure - moved to is_a: PECO:0007240 ! plant macronutrient exposure
+* PECO:0001008 sulfate exposure - moved to is_a: PECO:0007295 ! sulfur nutrient exposure
+* Moved to be is_a: PECO:0007102 ! nitrogen fertilizer exposure: PECO:0001026 MTA nitrogen exposure; PECO:0001027 alanine nitrogen exposure; PECO:0001028 glutamate nitrogen exposure; PECO:0001029 arginine nitrogen exposure; PECO:0001030 ornithine nitrogen exposure; PECO:0001031
+glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:0007090 ammonium nitrate exposure; PECO:0007095 calcium nitrate exposure; 
+* Moved to is_a: PECO:0007240 ! plant macronutrient exposure PECO:0001064 potassium fertilizer exposure; PECO:0007102 nitrogen fertilizer exposure; PECO:0007103 phosphate fertilizer exposure
+* PECO:0007087 natural fertilizer exposure - moved to is_a: PECO:0007241 ! plant nutrient exposure
+
+
+
+
 
 
 # Created definitions for existing terms that had no definition:
@@ -126,6 +138,7 @@
 * PECO:0001055 inorganic gas exposure
 * PECO:0007185 salt exposure
 * PECO:0001019 organic gas exposure
-
-
-
+* PECO:0007045 primary plant macronutrient exposure
+* PECO:0007085 fertilizer exposure
+* PECO:0007086 chemical fertilizer exposure
+* 
