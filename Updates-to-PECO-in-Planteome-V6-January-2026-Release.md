@@ -71,6 +71,7 @@
 * PECO:0007269 growth chamber study: A plant study condition (PECO:0007231) where plants were grown in growth chambers under controlled light and temperature conditions.
 * PECO:0007173 high temperature exposure: The treatment involving an exposure to above optimal temperature.
 * PECO:0007174 cold temperature exposure: The treatment involving an exposure to cold or sub-optimal temperature.
+* PECO:0001035 stratification exposure: A physical exposure (PECO:0007316) which involves treating seeds to simulate natural conditions that the seeds must experience to overcome dormancy and allow germination to occur. Comment: Stratification refers to the the layering of seeds between moist papers or layers of soil and often involves cold and moist conditions, but some seeds require a period of warm stratification, followed by cold temperatures.
 
 
 
