@@ -20,6 +20,8 @@
 * PECO:0007159 sandy loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy loam soil.
 * PECO:0007373 mechanical damage exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to mechanical damage.
 * PECO:0007406 nitrate exposure: A nitrogen fertilizer exposure (PECO:0007102) involving a treatment or exposure of a plant structure (PO:0009011) to nitrate.
+* PECO:0007395 river delta region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing in the delta of a river where flooding can occur.
+* 
 
 # Revised definitions:
 * PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
@@ -32,14 +34,18 @@
 * PECO:0007131 middle infrared light exposure: The treatment using middle infrared light that contains energy in the range of wavelengths 1300-3000 nm.
 * PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000 nm.
 * PECO:0007202 infrared light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to infrared (IR) light in the wavelength range of 780 nm-1mm.
-* PECO:0007221 visible light exposure: The treatment using visible light in the wavelength range of 380-780 nM.
+* PECO:0007221 visible light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to visible light with the wavelength range of 380-780 nm.
 comment: Visible light is the portion of the electromagnetic spectrum that is visible to the human eye. The optical spectrum is a composite, or mixture, of the various colors.
-* PECO:0007222 ultraviolet light exposure: The treatment using UV light involving electromagnetic radiation in the wavelength range of 100-400nm.
+* PECO:0007222 ultraviolet light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to electromagnetic radiation in the wavelength range of 100-400 nm.
 * PECO:0007002 UV-A light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 315-400 nm. 
 * PECO:0007001 UV-B light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 280-315 nm.
 * PECO:0007129 UV-C light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 100-280 nm.
 * PECO:0007203 far red light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to far red light in the wavelength range of 700-800 nm.
-
+* PECO:0007628 X-ray exposure: A radiation quality exposure (PECO:0007154) involving the exposure to electromagnetic radiation with the wavelength range of 5 pm-10 nm.
+* PECO:0007359 plant experimental condition: A plant exposure (PECO:0001001) and/or study condition (PECO:0007231) applied to a whole plant (PO:0000003), a plant structure (PO:00090119), and/or a plant population.
+* ECO:0007176 altitude exposure: An ecological environment exposure (PECO:0007064) involving growth at a given elevation or height above sea level.
+* PECO:0007178 atmospheric pressure exposure: An ecological environment exposure (PECO:0007064) involving growth at a given air pressure.
+* 
 
 
 # Revised Names
@@ -49,7 +55,10 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007132 'far infra-red light exposure' to 'far infrared light exposure'
 * PECO:0007202 'IR light exposure' to 'infrared light exposure'
 * PECO:0007222 'UV light exposure' to 'ultraviolet light exposure'
-* PECO:0007231 'study type' to 'plant study conditions'
+* PECO:0007231 'study type' to 'plant study condition'
+* PECO:0007081 'river bank region exposure' to 'riverbank region exposure'
+* PECO:0007394 'desert like region exposure' to 'desert-like region exposure'
+* PECO:0007396 'flood prone region exposure' to 'flood-prone region exposure'
 
 
 
