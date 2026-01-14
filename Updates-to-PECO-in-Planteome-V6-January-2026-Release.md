@@ -6,12 +6,17 @@
 # Other Edits and Fixes:
 * Fixed and updated the CHEBI imports for the exposure patterns
 * Moved 2 fungal exposures that were showing up in the wrong place in browser
-* Moved four terms to be is_a: PECO:0001075 ! Oomycota exposure
+* Moved four terms to be children of new term: PECO:0001075 Oomycota exposure
 * Revised and updated NCBI Taxon IDs, added ~ 23 missing NCBI IDs 
 * Revised definitions and fixed typos on many terms
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
 * Revised and updated the PECO-README-editors.md on GitHub
 * Removed dual or triple  parentage on PECO:0007161 air temperature exposure; PECO:0007382 wind environment exposure; PECO:0007332 cold air temperature exposure; PECO:0007338 cold water temperature exposure; PECO:0007368 high water temperature exposure; 
+* PECO:0001018 cadmium exposure - moved to PECO:0001004 inorganic chemical exposure
+* PECO:0001020 carbon dioxide exposure - moved to PECO:0007023 ! gaseous exposure
+* PECO:0001070 calcium carbonate exposure - moved to is_a: PECO:0007297 ! calcium nutrient exposure
+* PECO:0007048 sodium chloride exposure - moved to is_a: PECO:0001004 ! inorganic chemical exposure
+
 
 # Created definitions for existing terms that had no definition:
 * PECO:0007156 clay soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to clay soil. 
@@ -25,7 +30,10 @@
 * PECO:0007076 moderate light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 200–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007271 low light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is less than 200 foot-candles. Comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007404 drought exposure: A water environment exposure (PECO:0007198) which is the treatment or exposure of plants to a prolonged dry period.
-* 
+
+
+
+
 
 # Revised Names
 * PECO:0007404 'drought environment' exposure to 'drought exposure'
@@ -72,10 +80,14 @@
 * PECO:0007173 high temperature exposure: The treatment involving an exposure to above optimal temperature.
 * PECO:0007174 cold temperature exposure: The treatment involving an exposure to cold or sub-optimal temperature.
 * PECO:0001035 stratification exposure: A physical exposure (PECO:0007316) which involves treating seeds to simulate natural conditions that the seeds must experience to overcome dormancy and allow germination to occur. Comment: Stratification refers to the the layering of seeds between moist papers or layers of soil and often involves cold and moist conditions, but some seeds require a period of warm stratification, followed by cold temperatures.
+* PECO:0001020 carbon dioxide exposure: A gaseous exposure that involves the application of carbon dioxide (CHEBI:16526).
+* PECO:0007024 aerobic environment exposure: An exposure to conditions in which oxygen is present.
+* PECO:0007025 anaerobic environment exposure: An exposure to conditions in which oxygen is absent.
+* PECO:0007048 sodium chloride exposure: An exposure involving the use of sodium chloride salt in the growth media.
 
 
 
-# Obsoleted terms (lacked def'ns or annotations since creation):
+# Obsoleted terms (lacked def'ns or annotations since creation, or were redundant with other terms):
 * PECO:0007004 loam content exposure
 * PECO:0007610 3-H exposure
 * PECO:0007611 3-H-deoxycytidine exposure
@@ -88,7 +100,7 @@
 * PECO:0007618 137-Cs or ggr ray exposure
 * PECO:0007619 226-Ra or agr ray exposure
 * PECO:0007620 60-Co or ggr ray exposure
-* PECO:0007196 light exposure (redundant)
+* PECO:0007196 light exposure
 * PECO:0007621 magnetic field exposure
 * PECO:0007622 neutrons exposure
 * PECO:0007623 252-Cf fission neutrons exposure
@@ -100,6 +112,10 @@
 * PECO:0007403 unknown exposure
 * PECO:0007160 water temperature exposure
 * PECO:0007161 air temperature exposure
+* PECO:0001007 mineral salt exposure
+* PECO:0001055 inorganic gas exposure
+* PECO:0007185 salt exposure
+* PECO:0001019 organic gas exposure
 
 
 
