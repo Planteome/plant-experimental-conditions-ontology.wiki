@@ -45,7 +45,7 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007132 'far infra-red light exposure' to 'far infrared light exposure'
 * PECO:0007202 'IR light exposure' to 'infrared light exposure'
 * PECO:0007222 'UV light exposure' to 'ultraviolet light exposure'
-*
+* PECO:0007231 'study type' to 'plant study conditions'
 
 
 
