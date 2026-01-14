@@ -22,6 +22,8 @@
 * PECO:0007395 river delta region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing in the delta of a river where flooding can occur.
 * PECO:0007075 high light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 500–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007076 moderate light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 200–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
+* PECO:0007271 low light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is less than 200 foot-candles
+* PECO:0007404 drought exposure: A water environment exposure (PECO:0007198) which is the treatment or exposure of plants to a prolonged dry period.
 * 
 
 
@@ -48,9 +50,11 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007203 far red light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to far red light in the wavelength range of 700-800 nm.
 * PECO:0007628 X-ray exposure: A radiation quality exposure (PECO:0007154) involving the exposure to electromagnetic radiation with the wavelength range of 5 pm-10 nm.
 * PECO:0007359 plant experimental condition: A plant exposure (PECO:0001001) and/or study condition (PECO:0007231) applied to a whole plant (PO:0000003), a plant structure (PO:00090119), and/or a plant population.
-* ECO:0007176 altitude exposure: An ecological environment exposure (PECO:0007064) involving growth at a given elevation or height above sea level.
+* PECO:0007176 altitude exposure: An ecological environment exposure (PECO:0007064) involving growth at a given elevation or height above sea level.
 * PECO:0007178 atmospheric pressure exposure: An ecological environment exposure (PECO:0007064) involving growth at a given air pressure.
-* PECO:0007152 radiation intensity exposure: The treatment involving amount of energy of any radiation incident upon (or flowing through) unit area, in unit time."
+* PECO:0007152 radiation intensity exposure: The treatment involving amount of energy of any radiation incident upon (or flowing through) unit area, in unit time.
+* PECO:0007396 flood-prone region exposure: An ecological environment exposure (PECO:0007064) involving a plant's exposure to growth conditions susceptible to inundation by water.
+
 
 
 # Revised Names
@@ -87,7 +91,6 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007624 radio wave exposure
 * PECO:0007625 stratosphere exposure
 * PECO:0007626 supersonic exposure
-* 
+* PECO:0007193 day light intensity exposure
 
-[Term]
 
