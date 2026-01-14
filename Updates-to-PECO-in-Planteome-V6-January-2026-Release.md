@@ -33,8 +33,6 @@
 
 
 
-
-
 # Revised Names
 * PECO:0007404 'drought environment' exposure to 'drought exposure'
 * PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
@@ -50,6 +48,8 @@
 * PECO:0007175 'temperature environment exposure' to 'temperature exposure'
 * PECO:0007319 'warm/hot air temperature exposure' to 'high air temperature exposure'
 * PECO:0007368 'warm/hot water temperature exposure' to 'high water temperature exposure'
+* PECO:0007165 'growth hormone exposure' to 'plant growth hormone exposure'
+
 
 
 # Revised definitions:
@@ -84,6 +84,12 @@
 * PECO:0007024 aerobic environment exposure: An exposure to conditions in which oxygen is present.
 * PECO:0007025 anaerobic environment exposure: An exposure to conditions in which oxygen is absent.
 * PECO:0007048 sodium chloride exposure: An exposure involving the use of sodium chloride salt in the growth media.
+* PECO:0007066 cytokinin exposure: A growth hormone exposure (PECO:0007165) involving the use of a cytokinin.
+* PECO:0007074 auxin exposure: A plant growth hormone exposure (PECO:0007165) involving the use of an auxin.
+* PECO:0007105 abscisic acid exposure: A plant growth hormone exposure (PECO:0007165) involving the use of abscisic acid.
+* PECO:0007180 2,4-dichlorophenoxyacetic acid exposure: An auxin exposure (PECO:0007074) involving use of 2,4-dichlorophenoxyacetic acid.
+* PECO:0007204 1-naphthaleneacetic acid exposure: An auxin exposure (PECO:0007074) involving use of 1-naphthaleneacetic acid.
+* PECO:0007290 kinetin exposure: A cytokinin exposure (PECO:0007066) involving use of kinetin, a synthetic cytokinin that promotes cell division. 
 
 
 
