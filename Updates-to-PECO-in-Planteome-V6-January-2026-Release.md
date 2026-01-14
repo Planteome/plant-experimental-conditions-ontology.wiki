@@ -62,5 +62,14 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007618 137-Cs or ggr ray exposure
 * PECO:0007619 226-Ra or agr ray exposure
 * PECO:0007620 60-Co or ggr ray exposure
+* PECO:0007196 light exposure (redundant)
+* PECO:0007621 magnetic field exposure
+* PECO:0007622 neutrons exposure
+* PECO:0007623 252-Cf fission neutrons exposure
+* PECO:0007624 radio wave exposure
+* PECO:0007625 stratosphere exposure
+* PECO:0007626 supersonic exposure
+* 
 
-*
+[Term]
+
