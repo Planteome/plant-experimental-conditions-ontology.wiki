@@ -22,7 +22,7 @@
 * PECO:0007395 river delta region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing in the delta of a river where flooding can occur.
 * PECO:0007075 high light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 500–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007076 moderate light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 200–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
-* PECO:0007271 low light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is less than 200 foot-candles
+* PECO:0007271 low light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is less than 200 foot-candles. Comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007404 drought exposure: A water environment exposure (PECO:0007198) which is the treatment or exposure of plants to a prolonged dry period.
 * 
 
@@ -34,9 +34,6 @@
 * PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
 * PECO:0007151 radiation exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) with a radiation type, intensity or quantity.
 * PECO:0007175 temperature environment exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to variations in temperature.
-* PECO:0007001 UV-B light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 280-315nm.
-* PECO:0007002 UV-A light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 315-400nm.
-* PECO:0007129 UV-C light exposure: An ultravoilet light (PECO:0007222) exposure involving light in the wavelength range of 100-280nm.
 * PECO:0007130 near infrared light exposure: The treatment using infrared light that contains energy in the range of wavelengths 750-1300nm, which is closest to visible light. 
 * PECO:0007131 middle infrared light exposure: The treatment using middle infrared light that contains energy in the range of wavelengths 1300-3000 nm.
 * PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000 nm.
@@ -52,8 +49,8 @@
 * PECO:0007176 altitude exposure: An ecological environment exposure (PECO:0007064) involving growth at a given elevation or height above sea level.
 * PECO:0007178 atmospheric pressure exposure: An ecological environment exposure (PECO:0007064) involving growth at a given air pressure.
 * PECO:0007152 radiation intensity exposure: The treatment involving amount of energy of any radiation incident upon (or flowing through) unit area, in unit time.
-* PECO:0007396 flood-prone region exposure: An ecological environment exposure (PECO:0007064) involving a plant's exposure to growth conditions susceptible to inundation by water.
-* PECO:0007224 light intensity exposure: An exposure of a plant or a plant part to the amount of light energy incident upon (or flowing through) a unit area in unit time.
+* PECO:0007396 flood-prone region exposure: An ecological environment exposure (PECO:0007064) involving a plant's exposure to growth conditions susceptible to inundation by water. Comment: Growth in flood-prone conditions may include exposure to anaerobic soils, salinity or toxicity, and may include standing water or intermittent flooding.  These conditions may be found in the vicinity of a water body such as an ocean or sea, river, lake, etc.
+* PECO:0007224 light intensity exposure: An exposure of a plant or a plant part to the amount of light energy incident upon (or flowing through) a unit area in unit time. Comment: Light intensity can be expressed in photometric units like lumens (total light output) or lux (light per area). The formula for intensity (I) is power (P) divided by area (A): (I=P/A). A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface
 
 
 
