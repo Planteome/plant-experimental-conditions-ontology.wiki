@@ -22,7 +22,7 @@
 * PECO:0001008 sulfate exposure - moved to is_a: PECO:0007295 ! sulfur nutrient exposure
 * Moved to be is_a: PECO:0007102 ! nitrogen fertilizer exposure: PECO:0001026 MTA nitrogen exposure; PECO:0001027 alanine nitrogen exposure; PECO:0001028 glutamate nitrogen exposure; PECO:0001029 arginine nitrogen exposure; PECO:0001030 ornithine nitrogen exposure; PECO:0001031
 glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:0007090 ammonium nitrate exposure; PECO:0007095 calcium nitrate exposure; 
-* Moved to is_a: PECO:0007240 ! plant macronutrient exposure PECO:0001064 potassium fertilizer exposure; PECO:0007102 nitrogen fertilizer exposure; PECO:0007103 phosphate fertilizer exposure
+* Moved to is_a: PECO:0007240 ! plant macronutrient exposure: PECO:0007102 nitrogen exposure; PECO:0007103 phosphate exposure; PECO:0007293 potassium exposure; PECO:0007397 phosphorus nutrient exposure;
 * PECO:0007087 natural fertilizer exposure - moved to is_a: PECO:0007241 ! plant nutrient exposure
 
 
@@ -141,4 +141,6 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 * PECO:0007045 primary plant macronutrient exposure
 * PECO:0007085 fertilizer exposure
 * PECO:0007086 chemical fertilizer exposure
-* 
+* PECO:0007284 nitrogen macronutrient exposure
+* PECO:0001064 potassium exposure
+
