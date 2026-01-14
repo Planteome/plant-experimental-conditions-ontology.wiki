@@ -11,6 +11,7 @@
 * Revised definitions and fixed typos on many terms
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
 * Revised and updated the PECO-README-editors.md on GitHub
+* Removed dual parentage on PECO:0007161 air temperature exposure; PECO:0007382 wind environment exposure
 
 # Created definitions for existing terms that had no definition:
 * PECO:0007156 clay soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to clay soil. 
