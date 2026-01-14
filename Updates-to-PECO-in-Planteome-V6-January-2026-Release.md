@@ -89,7 +89,11 @@
 * PECO:0007105 abscisic acid exposure: A plant growth hormone exposure (PECO:0007165) involving the use of abscisic acid.
 * PECO:0007180 2,4-dichlorophenoxyacetic acid exposure: An auxin exposure (PECO:0007074) involving use of 2,4-dichlorophenoxyacetic acid.
 * PECO:0007204 1-naphthaleneacetic acid exposure: An auxin exposure (PECO:0007074) involving use of 1-naphthaleneacetic acid.
-* PECO:0007290 kinetin exposure: A cytokinin exposure (PECO:0007066) involving use of kinetin, a synthetic cytokinin that promotes cell division. 
+* PECO:0007290 kinetin exposure: A cytokinin exposure (PECO:0007066) involving use of kinetin, a synthetic cytokinin that promotes cell division.
+* PECO:0007291 benzyladenine exposure: A cytokinin exposure (PECO:0007066) involving use of benzyladenine, a synthetic cytokinin. Comment: Benzyladenine (also known as 6-benzylaminopurine, or 6-BA) is a synthetic cytokinin which inhibits respiratory kinases in plants and promotes cell division.  Treatment with 6-BA promotes fruit quality and increases post-harvest life of green vegetables.
+* PECO:0007409 brassinosteroid exposure: A plant growth hormone exposure (PECO:0007165) involving the use of a brassinosteroid.
+
+
 
 
 
