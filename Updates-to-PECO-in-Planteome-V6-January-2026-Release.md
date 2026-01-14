@@ -11,7 +11,7 @@
 * Revised definitions and fixed typos on many terms
 * Revised/ fixed incorrectly encoded CAS number db xrefs on about 68 terms
 * Revised and updated the PECO-README-editors.md on GitHub
-* Removed dual parentage on PECO:0007161 air temperature exposure; PECO:0007382 wind environment exposure
+* Removed dual or triple  parentage on PECO:0007161 air temperature exposure; PECO:0007382 wind environment exposure; PECO:0007332 cold air temperature exposure; PECO:0007338 cold water temperature exposure; PECO:0007368 high water temperature exposure; 
 
 # Created definitions for existing terms that had no definition:
 * PECO:0007156 clay soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to clay soil. 
@@ -27,8 +27,21 @@
 * PECO:0007404 drought exposure: A water environment exposure (PECO:0007198) which is the treatment or exposure of plants to a prolonged dry period.
 * 
 
-
-
+# Revised Names
+* PECO:0007404 'drought environment' exposure to 'drought exposure'
+* PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
+* PECO:0007131 'middle infra-red light exposure' to 'middle infrared light exposure'
+* PECO:0007132 'far infra-red light exposure' to 'far infrared light exposure'
+* PECO:0007202 'IR light exposure' to 'infrared light exposure'
+* PECO:0007222 'UV light exposure' to 'ultraviolet light exposure'
+* PECO:0007231 'study type' to 'plant study condition'
+* PECO:0007081 'river bank region exposure' to 'riverbank region exposure'
+* PECO:0007394 'desert like region exposure' to 'desert-like region exposure'
+* PECO:0007396 'flood prone region exposure' to 'flood-prone region exposure'
+* PECO:0007173 'warm/hot temperature exposure' to 'high temperature exposure'
+* PECO:0007175 'temperature environment exposure' to 'temperature exposure'
+* PECO:0007319 'warm/hot air temperature exposure' to 'high air temperature exposure'
+* PECO:0007368 'warm/hot water temperature exposure' to 'high water temperature exposure'
 
 
 # Revised definitions:
@@ -56,21 +69,8 @@
 * PECO:0007255 laboratory study: A plant study condition (PECO:0007231) where the plants were grown under in vitro growth conditions in a laboratory.
 * PECO:0007256 field study: A plant study condition (PECO:0007231) where the plants were grown outdoors under field conditions.
 * PECO:0007269 growth chamber study: A plant study condition (PECO:0007231) where plants were grown in growth chambers under controlled light and temperature conditions.
-* 
-
-
-
-# Revised Names
-* PECO:0007404 'drought environment' exposure to 'drought exposure'
-* PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
-* PECO:0007131 'middle infra-red light exposure' to 'middle infrared light exposure'
-* PECO:0007132 'far infra-red light exposure' to 'far infrared light exposure'
-* PECO:0007202 'IR light exposure' to 'infrared light exposure'
-* PECO:0007222 'UV light exposure' to 'ultraviolet light exposure'
-* PECO:0007231 'study type' to 'plant study condition'
-* PECO:0007081 'river bank region exposure' to 'riverbank region exposure'
-* PECO:0007394 'desert like region exposure' to 'desert-like region exposure'
-* PECO:0007396 'flood prone region exposure' to 'flood-prone region exposure'
+* PECO:0007173 high temperature exposure: The treatment involving an exposure to above optimal temperature.
+* PECO:0007174 cold temperature exposure: The treatment involving an exposure to cold or sub-optimal temperature.
 
 
 
