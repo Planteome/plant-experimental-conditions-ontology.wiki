@@ -97,6 +97,8 @@
 * PECO:0007193 day light intensity exposure
 * PECO:0007280 unknown study type
 * PECO:0007403 unknown exposure
-* 
+* PECO:0007160 water temperature exposure
+* PECO:0007161 air temperature exposure
+
 
 
