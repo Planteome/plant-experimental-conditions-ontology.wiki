@@ -51,7 +51,11 @@
 * PECO:0007152 radiation intensity exposure: The treatment involving amount of energy of any radiation incident upon (or flowing through) unit area, in unit time.
 * PECO:0007396 flood-prone region exposure: An ecological environment exposure (PECO:0007064) involving a plant's exposure to growth conditions susceptible to inundation by water. Comment: Growth in flood-prone conditions may include exposure to anaerobic soils, salinity or toxicity, and may include standing water or intermittent flooding.  These conditions may be found in the vicinity of a water body such as an ocean or sea, river, lake, etc.
 * PECO:0007224 light intensity exposure: An exposure of a plant or a plant part to the amount of light energy incident upon (or flowing through) a unit area in unit time. Comment: Light intensity can be expressed in photometric units like lumens (total light output) or lux (light per area). The formula for intensity (I) is power (P) divided by area (A): (I=P/A). A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface
-
+* PECO:0007248 greenhouse study: A plant study condition (PECO:0007231) where the plants were grown under greenhouse conditions.
+* PECO:0007255 laboratory study: A plant study condition (PECO:0007231) where the plants were grown under in vitro growth conditions in a laboratory.
+* PECO:0007256 field study: A plant study condition (PECO:0007231) where the plants were grown outdoors under field conditions.
+* PECO:0007269 growth chamber study: A plant study condition (PECO:0007231) where plants were grown in growth chambers under controlled light and temperature conditions.
+* 
 
 
 
@@ -90,5 +94,8 @@
 * PECO:0007625 stratosphere exposure
 * PECO:0007626 supersonic exposure
 * PECO:0007193 day light intensity exposure
+* PECO:0007280 unknown study type
+* PECO:0007403 unknown exposure
+* 
 
 
