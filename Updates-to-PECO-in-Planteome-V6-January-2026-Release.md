@@ -41,8 +41,7 @@
 * PECO:0007131 middle infrared light exposure: The treatment using middle infrared light that contains energy in the range of wavelengths 1300-3000 nm.
 * PECO:0007132 far infrared light exposure: The treatment using far infrared light involving light that contains energy in the range of wavelengths 3000-14,000 nm.
 * PECO:0007202 infrared light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to infrared (IR) light in the wavelength range of 780 nm-1mm.
-* PECO:0007221 visible light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to visible light with the wavelength range of 380-780 nm.
-comment: Visible light is the portion of the electromagnetic spectrum that is visible to the human eye. The optical spectrum is a composite, or mixture, of the various colors.
+* PECO:0007221 visible light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to visible light with the wavelength range of 380-780 nm. Comment: Visible light is the portion of the electromagnetic spectrum that is visible to the human eye. The optical spectrum is a composite, or mixture, of the various colors.
 * PECO:0007222 ultraviolet light exposure: A radiation quality exposure (PECO:0007154) involving the exposure to electromagnetic radiation in the wavelength range of 100-400 nm.
 * PECO:0007002 UV-A light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 315-400 nm. 
 * PECO:0007001 UV-B light exposure: An ultraviolet light (PECO:0007222) exposure involving light in the wavelength range of 280-315 nm.
@@ -54,6 +53,8 @@ comment: Visible light is the portion of the electromagnetic spectrum that is vi
 * PECO:0007178 atmospheric pressure exposure: An ecological environment exposure (PECO:0007064) involving growth at a given air pressure.
 * PECO:0007152 radiation intensity exposure: The treatment involving amount of energy of any radiation incident upon (or flowing through) unit area, in unit time.
 * PECO:0007396 flood-prone region exposure: An ecological environment exposure (PECO:0007064) involving a plant's exposure to growth conditions susceptible to inundation by water.
+* PECO:0007224 light intensity exposure: An exposure of a plant or a plant part to the amount of light energy incident upon (or flowing through) a unit area in unit time.
+
 
 
 
