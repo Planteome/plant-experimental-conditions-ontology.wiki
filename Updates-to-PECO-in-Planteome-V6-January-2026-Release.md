@@ -120,7 +120,6 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 * PECO:0007079 sulfate fertilizer exposure
 * PECO:0007085 fertilizer exposure
 * PECO:0007086 chemical fertilizer exposure
-* PECO:0007403 unknown exposure
 * PECO:0007004 loam content exposure
 * PECO:0007103 phosphate fertilizer exposure
 * PECO:0007160 water temperature exposure
@@ -130,6 +129,7 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 * PECO:0007196 light exposure
 * PECO:0007280 unknown study type
 * PECO:0007284 nitrogen macronutrient exposure
+* PECO:0007403 unknown exposure
 * PECO:0007570 sulfur mustard exposure
 * PECO:0007610 3-H exposure
 * PECO:0007611 3-H-deoxycytidine exposure
