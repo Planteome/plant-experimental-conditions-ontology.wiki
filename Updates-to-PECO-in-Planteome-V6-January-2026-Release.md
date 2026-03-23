@@ -126,8 +126,8 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 * PECO:0007160 water temperature exposure
 * PECO:0007161 air temperature exposure
 * PECO:0007185 salt exposure
-* PECO:0007196 light exposure
 * PECO:0007193 day light intensity exposure
+* PECO:0007196 light exposure
 * PECO:0007280 unknown study type
 * PECO:0007284 nitrogen macronutrient exposure
 * PECO:0007570 sulfur mustard exposure
