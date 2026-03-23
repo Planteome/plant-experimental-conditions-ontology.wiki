@@ -30,18 +30,22 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 
 
 # Created definitions for existing terms that had no definition:
+* PECO:0007051 sand content exposure: An exposure involving growing plants in a sandy soil growth media.
+* PECO:0007054 clay content exposure:An exposure involving growing plants in a clay soil growth media
+* PECO:0007075 high light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 500–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
+* PECO:0007076 moderate light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 200–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
+* PECO:0007081 riverbank region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing on the side of a river where flooding can occur.
+* PECO:0007082 sea coast region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing near the edge of an ocean where flooding can occur.
 * PECO:0007156 clay soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to clay soil. 
 * PECO:0007157 loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to loam soil.
 * PECO:0007158 sandy soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy soil.
 * PECO:0007159 sandy loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy loam soil.
-* PECO:0007373 mechanical damage exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to mechanical damage.
-* PECO:0007406 nitrate exposure: A nitrogen fertilizer exposure (PECO:0007102) involving a treatment or exposure of a plant structure (PO:0009011) to nitrate.
-* PECO:0007395 river delta region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing in the delta of a river where flooding can occur.
-* PECO:0007075 high light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 500–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
-* PECO:0007076 moderate light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 200–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007271 low light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is less than 200 foot-candles. Comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
+* PECO:0007316 physical plant exposure: An abiotic plant exposure (PECO:0007191) involving the application of a physical factor such as temperature, moisture, gravity, wind, radiation, etc. or a combination thereof.
+* PECO:0007373 mechanical damage exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to mechanical damage.
+* PECO:0007395 river delta region exposure: A flood-prone region exposure (PECO:0007396) in which a plant is growing in the delta of a river where flooding can occur.
 * PECO:0007404 drought exposure: A water environment exposure (PECO:0007198) which is the treatment or exposure of plants to a prolonged dry period.
-
+* PECO:0007406 nitrate exposure: A nitrogen fertilizer exposure (PECO:0007102) involving a treatment or exposure of a plant structure (PO:0009011) to nitrate.
 
 
 # Revised Names
