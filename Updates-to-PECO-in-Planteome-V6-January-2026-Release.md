@@ -1,4 +1,4 @@
-# New terms added:
+# Two New terms added:
 * Knop's solution exposure (PECO:0001074): A hydroponic plant culture media exposure (PECO:0007067) which is an exposure to Knop's solution during growth.  Comment: Knop's solution is a nutrient solution used in growth experiments with higher plants and containing definite proportions of calcium nitrate, potassium nitrate, magnesium sulfate, monobasic potassium phosphate, and potassium chloride dissolved in water.
 * Oomycota exposure (PECO:0001075): A biotic plant exposure (PECO:0007357) involving the exposure of a plant structure (PO:0009011) to an Oomycete organism. [NCBITaxon:4762, PECO:cooperl]
 
@@ -13,7 +13,7 @@
 * Revised and updated the PECO-README-editors.md on GitHub
 * Removed dual or triple  parentage on PECO:0007161 air temperature exposure; PECO:0007382 wind environment exposure; PECO:0007332 cold air temperature exposure; PECO:0007338 cold water temperature exposure; PECO:0007368 high water temperature exposure; 
 
-#Terms moved to new parent
+# 26 Terms moved to new parent
 * PECO:0001018 cadmium exposure - moved to PECO:0001004 inorganic chemical exposure
 * PECO:0001020 carbon dioxide exposure - moved to PECO:0007023 ! gaseous exposure
 * PECO:0001070 calcium carbonate exposure - moved to is_a: PECO:0007297 ! calcium nutrient exposure
@@ -44,7 +44,7 @@
 * PECO:0001021 ozone exposure  - moved to is_a: PECO:0007023 ! gaseous exposure
 
 
-# Created definitions for existing terms that had no definition:
+# Created definitions for 40 existing terms that had no definition:
 * PECO:0007051 sand content exposure: An exposure involving growing plants in a sandy soil growth media.
 * PECO:0007054 clay content exposure:An exposure involving growing plants in a clay soil growth media
 * PECO:0007075 high light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is between 500–1,000 foot-candles. comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
@@ -64,7 +64,7 @@
 * PECO:0007406 nitrate exposure: A nitrogen fertilizer exposure (PECO:0007102) involving a treatment or exposure of a plant structure (PO:0009011) to nitrate.
 
 
-# Revised Names
+# Revised Names of 15 terms
 * PECO:0007404 'drought environment' exposure to 'drought exposure'
 * PECO:0007130 'near infra-red light exposure' to 'near infrared light exposure'
 * PECO:0007131 'middle infra-red light exposure' to 'middle infrared light exposure'
@@ -83,7 +83,7 @@
 
 
 
-# Revised definitions:
+# Revised definitions of 40 terms:
 * PECO:0007146 gravity exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to different levels of gravity.
 * PECO:0007151 radiation exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) with a radiation type, intensity or quantity.
 * PECO:0007175 temperature environment exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to variations in temperature.
@@ -125,7 +125,7 @@
 * PECO:0007409 brassinosteroid exposure: A plant growth hormone exposure (PECO:0007165) involving the use of a brassinosteroid.
 
 
-# Obsoleted terms (lacked def'ns or annotations since creation, or were redundant with other terms):
+# Obsoleted 37 terms (lacked def'ns or annotations since creation, or were redundant with other terms):
 * PECO:0001007 mineral salt exposure
 * PECO:0001019 organic gas exposure
 * PECO:0001025 urea nitrogen exposure
