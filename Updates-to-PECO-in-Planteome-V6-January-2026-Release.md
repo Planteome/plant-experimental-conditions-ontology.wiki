@@ -40,6 +40,7 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 * PECO:0007157 loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to loam soil.
 * PECO:0007158 sandy soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy soil.
 * PECO:0007159 sandy loam soil exposure: A soil type exposure (PECO:0007155) involving a treatment or exposure of a plant structure (PO:0009011) to sandy loam soil.
+* PECO:0007259 soil water content exposure: The treatment involving an exposure to varying amounts of water in soil growth media.
 * PECO:0007271 low light intensity exposure: A light intensity exposure (PECO:0007224) where the intensity of the light for plant growth is less than 200 foot-candles. Comment: A foot-candle is a unit of illuminance equal to one lumen per square foot, measuring how much light is received by a surface.
 * PECO:0007316 physical plant exposure: An abiotic plant exposure (PECO:0007191) involving the application of a physical factor such as temperature, moisture, gravity, wind, radiation, etc. or a combination thereof.
 * PECO:0007373 mechanical damage exposure: A physical plant exposure (PECO:0007316) involving a treatment or exposure of a plant structure (PO:0009011) to mechanical damage.
