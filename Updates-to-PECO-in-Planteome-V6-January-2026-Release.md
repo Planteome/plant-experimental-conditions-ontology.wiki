@@ -111,7 +111,26 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 
 
 # Obsoleted terms (lacked def'ns or annotations since creation, or were redundant with other terms):
+* PECO:0001007 mineral salt exposure
+* PECO:0001019 organic gas exposure
+* PECO:0001025 urea nitrogen exposure
+* PECO:0001055 inorganic gas exposure
+* PECO:0001064 potassium fertilizer exposure
+* PECO:0007045 primary plant macronutrient exposure
+* PECO:0007079 sulfate fertilizer exposure
+* PECO:0007085 fertilizer exposure
+* PECO:0007086 chemical fertilizer exposure
+* PECO:0007403 unknown exposure
 * PECO:0007004 loam content exposure
+* PECO:0007103 phosphate fertilizer exposure
+* PECO:0007160 water temperature exposure
+* PECO:0007161 air temperature exposure
+* PECO:0007185 salt exposure
+* PECO:0007196 light exposure
+* PECO:0007193 day light intensity exposure
+* PECO:0007280 unknown study type
+* PECO:0007284 nitrogen macronutrient exposure
+* PECO:0007570 sulfur mustard exposure
 * PECO:0007610 3-H exposure
 * PECO:0007611 3-H-deoxycytidine exposure
 * PECO:0007612 3-H-thymidine exposure
@@ -123,29 +142,10 @@ glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:000709
 * PECO:0007618 137-Cs or ggr ray exposure
 * PECO:0007619 226-Ra or agr ray exposure
 * PECO:0007620 60-Co or ggr ray exposure
-* PECO:0007196 light exposure
 * PECO:0007621 magnetic field exposure
 * PECO:0007622 neutrons exposure
 * PECO:0007623 252-Cf fission neutrons exposure
 * PECO:0007624 radio wave exposure
 * PECO:0007625 stratosphere exposure
 * PECO:0007626 supersonic exposure
-* PECO:0007193 day light intensity exposure
-* PECO:0007280 unknown study type
-* PECO:0007403 unknown exposure
-* PECO:0007160 water temperature exposure
-* PECO:0007161 air temperature exposure
-* PECO:0001007 mineral salt exposure
-* PECO:0001055 inorganic gas exposure
-* PECO:0007185 salt exposure
-* PECO:0001019 organic gas exposure
-* PECO:0007045 primary plant macronutrient exposure
-* PECO:0007085 fertilizer exposure
-* PECO:0007086 chemical fertilizer exposure
-* PECO:0007284 nitrogen macronutrient exposure
-* PECO:0001064 potassium exposure
-* PECO:0001025 urea nitrogen exposure
-* PECO:0001064 potassium fertilizer exposure
-* PECO:0007079 sulfate fertilizer exposure
-* PECO:0007103 phosphate fertilizer exposure
-* PECO:0007570 sulfur mustard exposure
+
