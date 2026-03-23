@@ -20,9 +20,24 @@
 * PECO:0007048 sodium chloride exposure - moved to is_a: PECO:0001004 ! inorganic chemical exposure
 * PECO:0001006 phosphate exposure - moved to is_a: PECO:0007240 ! plant macronutrient exposure
 * PECO:0001008 sulfate exposure - moved to is_a: PECO:0007295 ! sulfur nutrient exposure
-* Moved to be is_a: PECO:0007102 ! nitrogen exposure: PECO:0001026 MTA nitrogen exposure; PECO:0001027 alanine nitrogen exposure; PECO:0001028 glutamate nitrogen exposure; PECO:0001029 arginine nitrogen exposure; PECO:0001030 ornithine nitrogen exposure; PECO:0001031
-glutamine nitrogen exposure; PECO:0001050 limited nitrogen exposure; PECO:0007090 ammonium nitrate exposure; PECO:0007095 calcium nitrate exposure; PECO:0007097 ammonium sulfate exposure; PECO:0007104 NPK fertilizer exposure; PECO:0007406 nitrate exposure
-* Moved to is_a: PECO:0007240 ! plant macronutrient exposure: PECO:0007102 nitrogen exposure; PECO:0007103 phosphate exposure; PECO:0007293 potassium exposure; PECO:0007397 phosphorus nutrient exposure;
+* Moved to be is_a: PECO:0007102 nitrogen exposure: 
+> PECO:0001026 MTA nitrogen exposure
+> PECO:0001027 alanine nitrogen exposure
+> PECO:0001028 glutamate nitrogen exposure
+> PECO:0001029 arginine nitrogen exposure
+> PECO:0001030 ornithine nitrogen exposure
+> PECO:0001031 glutamine nitrogen exposure
+> PECO:0001050 limited nitrogen exposure
+> PECO:0007090 ammonium nitrate exposure
+> PECO:0007095 calcium nitrate exposure
+> PECO:0007097 ammonium sulfate exposure
+> PECO:0007104 NPK fertilizer exposure
+> PECO:0007406 nitrate exposure
+* Moved to is_a: PECO:0007240 ! plant macronutrient exposure
+> PECO:0007102 nitrogen exposure
+> PECO:0007103 phosphate exposure
+> PECO:0007293 potassium exposure
+> PECO:0007397 phosphorus nutrient exposure
 * PECO:0007087 natural fertilizer exposure - moved to is_a: PECO:0007241 ! plant nutrient exposure
 * PECO:0007100 superphosphate exposure - moved to is_a: PECO:0001006 ! phosphate exposure
 * PECO:0001065 potassium chloride exposure  - moved to is_a: is_a: PECO:0007293 ! potassium exposure
